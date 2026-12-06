@@ -45,7 +45,7 @@ services:
       - "traefik.http.services.frontend.loadbalancer.sticky.cookie=true"
       - "traefik.http.services.frontend.loadbalancer.sticky.cookie.name=myfrontend-session"
   webserver:
-    image: traefik:v3.1
+    image: traefik:v3.8
     command:
       - "--api.insecure=true"
       - "--entrypoints.web.address=:80"
